@@ -83,7 +83,7 @@ export default async function Home() {
 
         <nav className="tiles" aria-label="The demos">
           {list.map((demo) => (
-            <a key={demo.id} href={demo.url} className={`tile tile-${demo.id}`}>
+            <a key={demo.id} href={demo.url} target="_blank" rel="noopener noreferrer" className={`tile tile-${demo.id}`}>
               <span className="tile-body">
                 {demo.id === "neon-nights" && <span className="tile-glow" />}
                 <span className="tile-logo">
@@ -94,7 +94,7 @@ export default async function Home() {
                   <Arrow />
                 </span>
                 {demo.id === "demo-government" && <span className="tile-bar" />}
-                <span className="sr-only">Open the {demo.name} demo</span>
+                <span className="sr-only">Open the {demo.name} demo (opens in a new tab)</span>
               </span>
             </a>
           ))}
@@ -115,7 +115,7 @@ export default async function Home() {
         <ul className="rows">
           {list.map((demo) => (
             <li key={demo.id}>
-              <a href={demo.url} className="row demo-row">
+              <a href={demo.url} target="_blank" rel="noopener noreferrer" className="row demo-row">
                 <span className="row-no">{demo.no}</span>
                 <span className={`mini mini-${demo.id}`} aria-hidden="true">
                   <span className="mini-body">
@@ -135,6 +135,7 @@ export default async function Home() {
                   <span className="row-arrow" aria-hidden="true">
                     <Arrow />
                   </span>
+                  <span className="sr-only">(opens in a new tab)</span>
                 </span>
               </a>
             </li>

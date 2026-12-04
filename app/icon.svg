@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- The wallet mark of the page's credential card, on the card's navy. -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#14264f" stroke="#c9a45c" stroke-width="3"/>
+  <g transform="translate(9.5 9.5) scale(1.875)" stroke="#c9a45c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.2 6.5H18.8C20.015 6.5 21 7.48497 21 8.7V16.8C21 18.015 20.015 19 18.8 19H5.2C3.98497 19 3 18.015 3 16.8V8.7C3 7.48497 3.98497 6.5 5.2 6.5Z"/>
+    <path d="M16 12.7H18"/>
+    <path d="M6 6.5L15 3.5L16 6.5"/>
+  </g>
+</svg>
