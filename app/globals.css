@@ -1,0 +1,956 @@
+/* EUDI Wallet Demos: Figma "Cover — EUDI Wallet Demos" (node 79:3), drawn at
+   1920 wide with a 1680 content column. Values in px are the design's. */
+
+:root {
+  --bg: #0a1430;
+  --gold: #c9a45c;
+  --ink: #fff;
+  --cream-90: rgba(242, 238, 230, 0.9);
+  --cream-85: rgba(242, 238, 230, 0.85);
+  --cream-75: rgba(242, 238, 230, 0.75);
+  --cream-72: rgba(242, 238, 230, 0.72);
+  --cream-62: rgba(242, 238, 230, 0.62);
+  --line: rgba(242, 238, 230, 0.14);
+  --gutter: clamp(24px, 6.25vw, 120px);
+  --section-gap: clamp(72px, 7.1vw, 136px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+img {
+  display: block;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.page {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 88px;
+}
+
+.wrap {
+  position: relative;
+  width: min(1680px, 100% - 2 * var(--gutter));
+  margin-inline: auto;
+}
+
+/* ---------- Background light ---------- */
+
+.glows {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.glow {
+  position: absolute;
+  max-width: none;
+}
+
+.glow-top {
+  top: -300px;
+  left: calc(50% - 60px);
+  width: 1400px;
+  height: 1100px;
+}
+
+.glow-card {
+  top: 80px;
+  left: calc(50% + 190px);
+  width: 700px;
+  height: 500px;
+}
+
+.glow-mid {
+  top: 950px;
+  left: calc(50% - 1460px);
+  width: 1500px;
+  height: 1100px;
+}
+
+.glow-lower {
+  bottom: -245px;
+  left: calc(50% - 60px);
+  width: 1300px;
+  height: 1000px;
+}
+
+.glow-gold {
+  bottom: -445px;
+  left: calc(50% + 340px);
+  width: 900px;
+  height: 600px;
+}
+
+/* ---------- Eyebrow ---------- */
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cream-90);
+}
+
+.eyebrow::before {
+  content: "";
+  flex: none;
+  width: 28px;
+  height: 2px;
+  background: var(--gold);
+}
+
+.eyebrow-lg {
+  font-size: clamp(14px, 0.94vw, 18px);
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding-top: clamp(48px, 5.4vw, 104px);
+}
+
+.hero h1 {
+  position: relative;
+  z-index: 1;
+  margin: clamp(40px, 3.65vw, 70px) 0 0 -0.054em;
+  font-size: clamp(56px, 7.71vw, 148px);
+  font-weight: 700;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+}
+
+.subtitle {
+  position: relative;
+  z-index: 1;
+  margin-top: 30px;
+  font-size: clamp(19px, 1.56vw, 30px);
+  letter-spacing: -0.005em;
+  color: var(--cream-72);
+}
+
+/* The credential card: 600 × 380 turned 7°, its top left at 1194, 185 of the frame. */
+.showpiece {
+  position: absolute;
+  top: calc(185px * var(--s, 1));
+  right: 5px;
+  width: 600px;
+  height: 380px;
+  transform-origin: 100% 0;
+  scale: var(--s, 1);
+}
+
+.showpiece-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  rotate: 7deg;
+}
+
+.card-behind {
+  position: absolute;
+  left: 51.5px;
+  top: -26px;
+  width: 560px;
+  height: 350px;
+  rotate: -4deg;
+  border: 1px solid rgba(201, 164, 92, 0.18);
+  border-radius: 30px;
+  background: #14224a;
+  opacity: 0.7;
+}
+
+.card {
+  position: absolute;
+  left: 0;
+  top: 20px;
+  width: 560px;
+  height: 350px;
+  overflow: hidden;
+  border: 1.5px solid rgba(201, 164, 92, 0.75);
+  border-radius: 30px;
+  background: linear-gradient(140.19deg, #1e3366 0%, #14264f 39.286%, #0f1d40 71.429%);
+  box-shadow:
+    0 0 70px 0 rgba(201, 164, 92, 0.14),
+    0 50px 90px -10px rgba(2, 6, 17, 0.75);
+}
+
+.card-sheen {
+  position: absolute;
+  left: -256.7px;
+  top: 202.7px;
+  width: 900px;
+  height: 120px;
+  rotate: 22deg;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0));
+}
+
+.card-qr {
+  position: absolute;
+  left: 329.5px;
+  top: 38.5px;
+  width: 189px;
+  height: 189px;
+}
+
+.card-mark {
+  position: absolute;
+  left: 38.5px;
+  top: 38.5px;
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid var(--gold);
+  border-radius: 12px;
+}
+
+.card-mark img {
+  position: absolute;
+  left: 8.5px;
+  top: 8.5px;
+  width: 24px;
+  height: 24px;
+}
+
+.card p {
+  position: absolute;
+  white-space: nowrap;
+}
+
+.card-kicker {
+  left: 98.5px;
+  top: 42.5px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--cream-90);
+}
+
+.card-sub {
+  left: 98.5px;
+  top: 64.5px;
+  font-size: 15px;
+  color: rgba(242, 238, 230, 0.55);
+}
+
+.card-redacted {
+  position: absolute;
+  left: 38.5px;
+  height: 10px;
+  border-radius: 5px;
+  background: rgba(242, 238, 230, 0.14);
+}
+
+.card-redacted.r1 {
+  top: 156.5px;
+  width: 150px;
+  background: rgba(242, 238, 230, 0.22);
+}
+
+.card-redacted.r2 {
+  top: 182.5px;
+  width: 220px;
+}
+
+.card-redacted.r3 {
+  top: 208.5px;
+  width: 120px;
+}
+
+.card-seal {
+  position: absolute;
+  left: 38.5px;
+  top: 248.5px;
+  width: 64px;
+  height: 64px;
+  border-radius: 32px;
+  background: var(--gold);
+}
+
+.card-seal img {
+  position: absolute;
+  left: 17px;
+  top: 17px;
+  width: 30px;
+  height: 30px;
+}
+
+.card-verified {
+  left: 120.5px;
+  top: 256.5px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.card-note {
+  left: 120.5px;
+  top: 286.5px;
+  font-size: 15px;
+  color: rgba(242, 238, 230, 0.6);
+}
+
+.card-chip {
+  position: absolute;
+  left: 466.5px;
+  top: 270.5px;
+  width: 52px;
+  height: 40px;
+  border-radius: 8px;
+  background: linear-gradient(to right, #e2c688, #a9843f);
+}
+
+/* ---------- Demo tiles ---------- */
+
+/* Tile contents are laid out in the design's 541 × 196 px and scale with the tile. */
+.tiles {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: clamp(48px, 4.7vw, 90px);
+}
+
+.tile {
+  --u: calc(100cqw / 541);
+  position: relative;
+  container-type: inline-size;
+  display: block;
+  aspect-ratio: 541 / 196;
+  border-radius: 16px;
+  overflow: hidden;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px -16px rgba(2, 6, 17, 0.8);
+}
+
+.tile-body {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.tile-neon-nights {
+  background: #0a0710;
+}
+
+.tile-the-pearls {
+  background: #f6f1e8;
+}
+
+.tile-demo-government {
+  background: #fff;
+}
+
+.tile-glow {
+  position: absolute;
+  left: calc(180 * var(--u));
+  top: calc(40 * var(--u));
+  width: calc(520 * var(--u));
+  height: calc(300 * var(--u));
+  background: url("/figma/neon-ellipse.svg") center / 100% 100% no-repeat;
+}
+
+.tile-logo {
+  position: absolute;
+  left: calc(30 * var(--u));
+  top: calc(28 * var(--u));
+}
+
+.tile-the-pearls .tile-logo {
+  top: calc(34 * var(--u));
+}
+
+.tile-demo-government .tile-logo {
+  top: calc(42 * var(--u));
+}
+
+.tile-caption {
+  position: absolute;
+  left: calc(32 * var(--u));
+  top: calc(152 * var(--u));
+  font-size: max(11px, calc(15 * var(--u)));
+  white-space: nowrap;
+}
+
+.tile-neon-nights .tile-caption {
+  font-family: var(--font-neon-mono), ui-monospace, monospace;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(245, 240, 248, 0.7);
+}
+
+.tile-the-pearls .tile-caption {
+  top: calc(150 * var(--u));
+  font-family: var(--font-pearls-sans), sans-serif;
+  letter-spacing: 0.02em;
+  color: #58635c;
+}
+
+.tile-demo-government .tile-caption {
+  font-family: var(--font-gov), sans-serif;
+  color: #474e57;
+}
+
+.arrow-ring {
+  position: absolute;
+  left: calc(465.5 * var(--u));
+  top: calc(12.5 * var(--u));
+  display: grid;
+  place-items: center;
+  width: calc(52 * var(--u));
+  height: calc(52 * var(--u));
+  border-radius: 50%;
+  background: url("/figma/arrow-ring.svg") center / 100% 100% no-repeat;
+  color: var(--gold);
+  transition:
+    background-color 0.25s ease,
+    translate 0.25s ease;
+}
+
+.tile:hover .arrow-ring {
+  background-color: rgba(201, 164, 92, 0.14);
+  translate: calc(4 * var(--u)) 0;
+}
+
+.tile-bar,
+.mini-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6px;
+  background: #0b3a75;
+}
+
+.hint {
+  margin-top: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--cream-62);
+}
+
+/* ---------- Demo logos (sizes in --u: tile or mini-logo pixels) ---------- */
+
+.logo-neon {
+  display: block;
+  font-family: var(--font-neon), sans-serif;
+  font-variation-settings: "opsz" 72;
+  font-weight: 900;
+  font-size: calc(86 * var(--u));
+  line-height: 0.85;
+  color: #ff2ec8;
+  white-space: nowrap;
+}
+
+.logo-pearls {
+  display: flex;
+  align-items: center;
+  gap: calc(32.9 * var(--u));
+  font-family: var(--font-pearls), serif;
+  font-weight: 500;
+  font-size: calc(70.5 * var(--u));
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: #1f3b2f;
+  white-space: nowrap;
+}
+
+.logo-pearls img {
+  width: calc(70.5 * var(--u));
+  height: calc(70.5 * var(--u));
+}
+
+.logo-pearls em {
+  font-style: italic;
+}
+
+.logo-gov {
+  display: flex;
+  align-items: center;
+  gap: calc(23.8 * var(--u));
+  font-family: var(--font-gov), sans-serif;
+  white-space: nowrap;
+}
+
+.logo-gov img {
+  width: calc(51 * var(--u));
+  height: calc(57.8 * var(--u));
+}
+
+.logo-gov-divider {
+  width: calc(1.7 * var(--u));
+  height: calc(61.2 * var(--u));
+  background: #c7cdd5;
+}
+
+.logo-gov-words {
+  display: flex;
+  flex-direction: column;
+  gap: calc(1.7 * var(--u));
+}
+
+.logo-gov-name {
+  font-size: calc(35.7 * var(--u));
+  font-weight: 700;
+  line-height: 1.1;
+  color: #1b1f24;
+}
+
+.logo-gov-sub {
+  font-size: calc(22.95 * var(--u));
+  line-height: 1.45;
+  color: #474e57;
+}
+
+/* ---------- Intro ---------- */
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: clamp(80px, 7.55vw, 145px);
+}
+
+.intro-text {
+  font-size: clamp(26px, 2.29vw, 44px);
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+  max-width: 1680px;
+}
+
+/* ---------- Lists ---------- */
+
+.list-section {
+  margin-top: var(--section-gap);
+}
+
+.rows {
+  margin-top: 32px;
+  border-bottom: 1px solid var(--line);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  transition: background-color 0.2s ease;
+}
+
+.row:hover {
+  background: linear-gradient(to right, rgba(242, 238, 230, 0.035), rgba(242, 238, 230, 0));
+}
+
+.row-no {
+  flex: none;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+
+.row-text {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.row-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+.row-name {
+  font-size: clamp(22px, 1.56vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+.row-tag {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.row-desc {
+  font-size: clamp(17px, 1.09vw, 21px);
+  line-height: 1.4;
+  color: var(--cream-75);
+}
+
+.row-open {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 12px;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--cream-85);
+  white-space: nowrap;
+}
+
+.row-arrow {
+  display: flex;
+  color: var(--gold);
+  transition: translate 0.2s ease;
+}
+
+.row:hover .row-arrow,
+.row:hover .row-url-arrow {
+  translate: 4px 0;
+}
+
+/* Mini logo: 280 × 96, contents in its own pixels. */
+.mini {
+  --u: calc(100cqw / 280);
+  container-type: inline-size;
+  position: relative;
+  flex: none;
+  width: 280px;
+  aspect-ratio: 280 / 96;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.mini-body {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.mini > .mini-body > * {
+  position: absolute;
+}
+
+.mini-neon-nights {
+  background: #0a0710;
+}
+
+.mini-neon-nights .logo-neon {
+  left: calc(42.5 * var(--u));
+  top: calc(30 * var(--u));
+  font-size: calc(40 * var(--u));
+  line-height: 0.9;
+}
+
+.mini-the-pearls {
+  background: #f6f1e8;
+}
+
+.mini-the-pearls .logo-pearls {
+  left: calc(47.2 * var(--u));
+  top: calc(30.5 * var(--u));
+  gap: calc(16.1 * var(--u));
+  font-size: calc(34.5 * var(--u));
+  font-weight: 400;
+}
+
+.mini-the-pearls .logo-pearls img {
+  width: calc(34.5 * var(--u));
+  height: calc(34.5 * var(--u));
+}
+
+.mini-demo-government {
+  background: #fff;
+}
+
+.mini-demo-government .logo-gov {
+  left: calc(24.97 * var(--u));
+  top: calc(27.02 * var(--u));
+  gap: calc(13.3 * var(--u));
+}
+
+.mini-demo-government .logo-gov img {
+  width: calc(28.5 * var(--u));
+  height: calc(32.3 * var(--u));
+}
+
+.mini-demo-government .logo-gov-divider {
+  width: calc(0.95 * var(--u));
+  height: calc(34.2 * var(--u));
+}
+
+.mini-demo-government .logo-gov-words {
+  gap: calc(0.95 * var(--u));
+}
+
+.mini-demo-government .logo-gov-name {
+  font-size: calc(19.95 * var(--u));
+}
+
+.mini-demo-government .logo-gov-sub {
+  font-size: calc(12.825 * var(--u));
+}
+
+.mini-demo-government .mini-bar {
+  height: 4px;
+}
+
+.resource-row {
+  padding: 30px 0;
+}
+
+.row-url {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 14px;
+  font-weight: 500;
+  color: var(--gold);
+}
+
+.row-url-text {
+  font-size: 19px;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+.row-url-arrow {
+  display: flex;
+  transition: translate 0.2s ease;
+}
+
+.resource-row:hover .row-url-text {
+  text-decoration-thickness: 2px;
+}
+
+/* ---------- Attribution ---------- */
+
+.attribution {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 40px;
+  margin-top: clamp(80px, 7.8vw, 149px);
+  padding-top: 40px;
+  border-top: 1px solid rgba(201, 164, 92, 0.4);
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: rgba(242, 238, 230, 0.6);
+}
+
+.designed-by {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 18px;
+  color: rgba(242, 238, 230, 0.7);
+}
+
+.oe-link {
+  display: block;
+}
+
+/* 335.222 × 44: mark at the left, wordmark from 18.63 % across and 16.93 % down. */
+.logo-oe {
+  position: relative;
+  display: block;
+  width: 335.222px;
+  height: 44px;
+}
+
+.logo-oe img {
+  position: absolute;
+}
+
+.logo-oe-mark {
+  left: 0;
+  top: 0;
+  width: 55.0911px;
+  height: 42.8657px;
+}
+
+.logo-oe-words {
+  left: 18.63%;
+  top: 16.93%;
+  width: 272.752px;
+  height: 36.5529px;
+}
+
+/* ---------- Narrower screens ---------- */
+
+/* The card shrinks with the hero (the design is 1920 wide), so it stays clear of the title and the tiles. */
+@media (max-width: 1839px) {
+  .showpiece {
+    --s: 0.92;
+  }
+}
+
+@media (max-width: 1679px) {
+  .showpiece {
+    --s: 0.84;
+  }
+}
+
+@media (max-width: 1519px) {
+  .showpiece {
+    --s: 0.76;
+  }
+}
+
+@media (max-width: 1359px) {
+  .showpiece {
+    --s: 0.68;
+  }
+}
+
+@media (max-width: 1199px) {
+  .showpiece {
+    --s: 0.55;
+  }
+}
+
+@media (max-width: 999px) {
+  .showpiece {
+    display: none;
+  }
+
+  .tiles {
+    grid-template-columns: minmax(0, 541px);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 899px) {
+  .row {
+    flex-wrap: wrap;
+    gap: 16px 20px;
+  }
+
+  .row-text {
+    flex-basis: 100%;
+  }
+
+  .demo-row .row-text {
+    order: 3;
+  }
+
+  .demo-row .row-open {
+    order: 4;
+  }
+
+  .mini {
+    width: min(280px, 100% - 52px);
+  }
+
+  .row-url-text {
+    font-size: 17px;
+    overflow-wrap: anywhere;
+  }
+
+  .row-url {
+    flex-shrink: 1;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 599px) {
+  .logo-oe {
+    width: 224px;
+    height: 29.4px;
+  }
+
+  .logo-oe-mark {
+    width: 36.8px;
+    height: 28.64px;
+  }
+
+  .logo-oe-words {
+    width: 182.25px;
+    height: 24.42px;
+  }
+
+  .designed-by {
+    gap: 16px;
+    white-space: nowrap;
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
+
+/* Arrow glyphs (logos.tsx), sized as the design's Inter text. */
+.arrow-ring .arrow {
+  width: calc(36 * var(--u));
+  height: calc(36 * var(--u));
+}
+
+.row-arrow .arrow {
+  width: 27px;
+  height: 27px;
+}
+
+.row-url-arrow .arrow {
+  width: 22px;
+  height: 22px;
+}

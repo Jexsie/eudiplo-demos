@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="28.5" height="32.3" viewBox="0 0 28.5 32.3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Shield mark" clip-path="url(#clip0_0_66)">
+<path id="Vector" d="M0 0H28.5V16.15C28.5 25.175 21.375 30.21 14.25 32.3C7.125 30.21 0 25.175 0 16.15V0Z" fill="#0B3A75"/>
+<path id="Vector_2" d="M15.675 4.75H12.825V7.6H15.675V4.75Z" fill="white"/>
+<path id="Vector_3" d="M15.2 9.025H13.3V24.225H15.2V9.025Z" fill="white"/>
+<path id="Vector_4" d="M4.75 9.5L11.875 11.4V13.775L4.75 11.875V9.5Z" fill="white"/>
+<path id="Vector_5" d="M6.175 13.775L11.875 15.39V17.765L6.175 16.15V13.775Z" fill="white"/>
+<path id="Vector_6" d="M7.6 18.05L11.875 19.38V21.755L7.6 20.425V18.05Z" fill="white"/>
+<path id="Vector_7" d="M23.75 9.5L16.625 11.4V13.775L23.75 11.875V9.5Z" fill="white"/>
+<path id="Vector_8" d="M22.325 13.775L16.625 15.39V17.765L22.325 16.15V13.775Z" fill="white"/>
+<path id="Vector_9" d="M20.9 18.05L16.625 19.38V21.755L20.9 20.425V18.05Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_66">
+<rect width="28.5" height="32.3" fill="white"/>
+</clipPath>
+</defs>
+</svg>

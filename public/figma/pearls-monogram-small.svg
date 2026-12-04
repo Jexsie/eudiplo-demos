@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34.5" height="34.5" viewBox="0 0 34.5 34.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Monogram" clip-path="url(#clip0_0_76)">
+<circle id="Shell" cx="17.25" cy="17.25" r="16.675" stroke-width="1.15" stroke="#1F3B2F"/>
+<circle id="Pearl" cx="19.55" cy="15.525" r="6.0375" fill="url(#paint0_radial_0_76)" stroke-width="0.575" stroke="#1F3B2F"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_76" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.4475 18.055) scale(6.325)">
+<stop stop-color="#FFFCF7"/>
+<stop offset="0.55" stop-color="#DBCFB8"/>
+<stop offset="1" stop-color="#9E8C6E"/>
+</radialGradient>
+<clipPath id="clip0_0_76">
+<rect width="34.5" height="34.5" fill="white"/>
+</clipPath>
+</defs>
+</svg>
